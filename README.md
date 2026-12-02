@@ -21,3 +21,6 @@ pip install pandas scikit-learn matplotlib seaborn
 - `heart_2022_with_nans.csv` — Raw dataset used by the models.
 - OR `heart_2022_no_nans.csv` — Cleaned dataset used by the models.
 - `heart_attack_lifestyle_ml.ipynb` — Preprocesses the 11 features, trains Logistic Regression and Linear SVM, prints evaluations and confusion matrices, and makes comparison plots.
+
+## How to Run
+- Download the dataset and put it in the same directory as the .ipynb file. Then, run the .ipynb file.
