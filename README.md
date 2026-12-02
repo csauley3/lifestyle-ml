@@ -23,4 +23,4 @@ pip install pandas scikit-learn matplotlib seaborn
 - `heart_attack_lifestyle_ml.ipynb` — Preprocesses the 11 features, trains Logistic Regression and Linear SVM, prints evaluations and confusion matrices, and makes comparison plots.
 
 ## How to Run
-- Download the dataset and put it in the same directory as the .ipynb file. Then, run the .ipynb file.
+- Download the dataset and make sure it is in the same directory as the .ipynb file. Then, run the .ipynb file.
